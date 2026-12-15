@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Bag</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+     <!-- Sidhuvud och navigering-->
+     <header class="header">
+        <a href="index.html" class="logo">
+            <img src="images/logotyp.svg" alt="logotyp för Daily Bag">
+        </a>
+
+        <nav class="navigation">
+            <a href="produkter.html">Shoppa</a>
+            <a href="om-oss.html">Om oss</a>
+            <a href="varukorg.html" class="cart-link" aria-label="Varukorg">
+                <svg xmlns="http://www.w3.org/2000/svg"
+                width="23" height="23"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round">
+
+                <path d="M5 8h14l1 13H4L5 8z"/>
+                <path d="M9 8V6a3 3 0 0 1 6 0v2"/>
+            </svg>
+            </a>  
+        </nav>
+     </header>
+
+     <main class="single-product">
+
+        <section class="product-details">
+            <div class="product-image">
+                <picture>
+                    <source srcset="images/vaska2.avif" type="image/avif">
+                    <img src="images/vaska2.jpg" alt="The Daily Bag i svart">
+                </picture>
+            </div>
+
+            <div class="product-info">
+                <h1>The Daily Bag</h1>
+                <p class="product-price">549 kr</p>
+                <p class="product-description">
+                    The Daily Bag är en elegant svart väska med silverdetaljer som ger en mordern och exlusiv känsla.
+                    Desginen gör väskan enkel att matcha med olika outfits och passar lika bra till vardags som till kvällens tillfällen.
+                </p>
+                <p class="product-color">Färg: Svart</p>
+                <button class="add-to-cart">Lägg i varukorgen</button>
+            </div>
+        </section>
+     </main>
+    
+</body>
+</html>
