@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Bag</title>
+     <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+     <!-- Sidhuvud och navigering-->
+     <header class="header">
+        <a href="index.html" class="logo">
+            <img src="images/logotyp.svg" alt="logotyp för Daily Bag">
+        </a>
+
+        <nav class="navigation">
+            <a href="produkter.html">Shoppa</a>
+            <a href="om-oss.html">Om oss</a>
+            <a href="varukorg.html" class="cart-link" aria-label="Varukorg">
+                <svg xmlns="http://www.w3.org/2000/svg"
+                width="23" height="23"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round">
+
+                <path d="M5 8h14l1 13H4L5 8z"/>
+                <path d="M9 8V6a3 3 0 0 1 6 0v2"/>
+            </svg>
+            </a>  
+        </nav>
+     </header>
+
+     <!-- Varukorg -->
+      <main class="cart-page">
+        <h1>Varukorg</h1>
+
+        <div class="cart-content">
+
+            <section class="cart-items">
+                <h2>Dina väsko</h2>
+
+                <div class="cart-item">
+                    <picture>
+                        <source srcset="images/vaska1.avif" type="image/avif">
+                        <img src="images/vaska1.jpg" alt="The Paris Bag i beige färg">
+                    </picture>
+
+                    <div class="cart-item-info">
+                        <h3>The Paris bag</h3>
+                        <p>Antal: 1</p>
+                    </div>
+
+                    <p class="cart-item-price">449 kr</p>
+                </div>
+
+                <div class="cart-item">
+                    <picture>
+                        <source srcset="images/vaska2.avif" type="image/avif">
+                        <img src="images/vaska2.jpg" alt="The Daily Bag i svart färg">
+                    </picture>
+
+                    <div class="cart-item-info">
+                        <h3>The Daily bag</h3>
+                        <p>Antal: 1</p>
+                    </div>
+
+                    <p class="cart-item-price">549 kr</p>
+                </div>
+            </section>
+
+            <aside class="cart-summary">
+                <h2>Sammanfattning</h2>
+                <p>2 väskor</p>
+
+                <div class="cart-total">
+                    <span>Totalt</span>
+                    <span>998 kr</span>
+                </div>
+            </aside>
+
+        </div>
+      </main>
+
+       <!-- Footer -->
+      <footer class="footer">
+        <img src="images/logotyp.svg" alt="Logotyp för Daily bag">
+        <p>Väskor som lyfter varje outift</p>
+        <p>© 2026 Daily Bag</p>
+      </footer>
+    
+</body>
+</html>
