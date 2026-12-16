@@ -498,5 +498,44 @@ footer p {
     .product-card h3 {
         font-size: 18px;
     }
+
+    /* Produktsidan */
+    .products-page {
+        padding: 20px 12px;
+    }
+
+    .products-intro {
+      margin: 15px auto 25px;
+      padding: 20px 15px;  
+    }
+
+    .products-intro h1 {
+        font-size: 28px;
+    }
+
+    .products-intro p {
+        font-size: 15px;
+    }
+
+    .all-products h2 {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+    .all-products .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .all-products .product-card img {
+        width: 100%;
+        height: auto;
+        max-height: none;
+        object-fit: contain;
+    }
+
+
+    .all-products .product-card p {
+       font-size: 15px; 
+    }
 }
 
