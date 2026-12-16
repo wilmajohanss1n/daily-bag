@@ -1,0 +1,56 @@
+/* Grundinställningar */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #FFFFFF;
+    color: #72584A;
+    font-family:'Cormorant Garamond', Georgia, serif;
+}
+
+h1, h2, h3, p {
+    margin-top: 0;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* Header */
+
+header {
+    background-color: rgba(194, 174, 148, 0.48);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+}
+
+.logo {
+    justify-self: start;
+}
+
+.logo img {
+    width: 130px;
+    height: auto;
+}
+
+.navigation {
+    display: flex;
+    justify-content: flex-end;
+    gap: 30px;
+}
+
+.navigation a {
+    font-size: 18px;
+}
+
