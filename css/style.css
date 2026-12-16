@@ -72,3 +72,85 @@ footer img {
 footer p {
     margin: 0;
 }
+
+/* Startisda */
+
+.hero {
+    position: relative;
+}
+
+.hero-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    margin: 0 auto;
+}
+
+.hero-content {
+    color: #EEEEEE;
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translate(-50%);
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 64px;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 22px;
+}
+
+.hero-content a {
+    font-size: 22px;
+    display: inline-block;
+    padding: 12px 30px;
+    border: 2px solid #4C2020;
+    background-color: #4C2020;
+    margin-top: 15px;
+    border-radius: 12px;
+}
+
+/* Våra favoriter */
+
+.favorites {
+    padding: 60px 40px;
+    background-color: rgba(194, 174, 148, 0.48);
+    border-radius: 12px;
+    margin: 40px;
+}
+
+.favorites h2 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.product-card {
+    text-align: center;
+}
+
+.product-card h3 {
+    margin-top: 15px;
+}
+
+.product-card img {
+    width: 100%;
+    height: 600px;
+    object-fit: contain;
+}
