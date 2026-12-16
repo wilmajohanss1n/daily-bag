@@ -403,4 +403,100 @@ footer p {
 
 
 
+/* Mobilanpassning */
+@media (max-width: 600px) {
+
+    /* Header */
+    .header {
+        padding: 8px 12px;
+        grid-template-columns: auto 1fr;
+    
+    }
+
+    .logo img {
+        width: 85px;
+    }
+
+    .navigation {
+        gap: 12px;
+        justify-content: flex-end;
+    }
+
+    .navigation a {
+        font-size: 18px;
+    }
+
+    /* Footer */
+    footer {
+        padding: 10px 12px;
+        gap: 10px;
+    }
+
+    .footer img {
+        width: 75px;
+
+    }
+
+    .footer p {
+        font-size: 13px;
+        text-align: right;
+    }
+
+    .hero-image img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+
+    }
+
+    /* Herobild och text */
+    .hero-content {
+       top: 50%;
+        left: 5%;
+        right: 5%;
+        transform: translateY(-50%);
+        text-align: left;
+    }
+
+    .hero-content h1 {
+        font-size: 28px;
+        margin-bottom: 5px;
+    }
+
+    .hero-content p {
+        font-size: 13px;
+    }
+
+    .hero-content a {
+        font-size: 13px;
+        padding: 7px 15px;
+    }
+
+    /* Våra favoriter med produktbilder */
+    .favorites {
+        margin: 20px 12px;
+        padding: 25px 15px;
+    }
+
+    .favorites h2 {
+        font-size: 26px;
+        margin-bottom: 25px;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .product-card img {
+        width: 100%;
+        height: auto;
+        max-height: none;
+        object-fit: contain;
+    }
+
+    .product-card h3 {
+        font-size: 18px;
+    }
+}
 
