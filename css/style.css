@@ -489,11 +489,13 @@ footer p {
     }
 
     .product-card img {
-        width: 100%;
+        width: 70%;
         height: auto;
         max-height: none;
         object-fit: contain;
+        margin: 0 auto;
     }
+    
 
     .product-card h3 {
         font-size: 18px;
