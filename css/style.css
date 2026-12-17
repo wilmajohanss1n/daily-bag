@@ -7,7 +7,7 @@
 body {
     margin: 0;
     background-color: #FFFFFF;
-    color: #72584A;
+    color: #4C2020;
     font-family:'Cormorant Garamond', Georgia, serif;
 }
 
@@ -243,6 +243,7 @@ footer p {
     line-height: 1.6;
     max-width: 50ch;
     margin-bottom: 25px;
+    font-weight: 500;
 }
 
 .product-color {
@@ -296,6 +297,7 @@ footer p {
     line-height: 1.6;
     max-width: 45ch;
     margin-bottom: 20px;
+    font-weight: 500;
 }
 
 .shop-button {
